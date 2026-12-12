@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f5f2" />
+  <link rel="stylesheet" href="./src/output.css" />
+  <title>Color Flipper</title>
+</head>
+
+<body>
+  <main class="app-shell">
+    <section class="color-panel" aria-labelledby="page-title">
+      <header class="panel-header">
+        <p class="eyebrow">Color studio</p>
+        <h1 id="page-title">Find your next color</h1>
+      </header>
+
+      <div class="color-readout" aria-live="polite">
+        <span class="readout-label">Current color</span>
+        <output id="display-color">#000000</output>
+      </div>
+
+      <button id="generate-btn" type="button">
+        <span>Generate color</span>
+        <span class="button-arrow" aria-hidden="true">&#8599;</span>
+      </button>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
