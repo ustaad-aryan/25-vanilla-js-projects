@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="./src/output.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4--birthday-project</title>
+</head>
+
+<body>
+  <header class="mx-auto max-w-xl px-4 pt-6">
+    <h2
+      class="flex items-center justify-between rounded-2xl border border-violet-100 bg-white px-5 py-4 text-lg font-bold text-slate-800 shadow-sm">
+      <span>Birthdays today</span>
+      <span id="bday-count"
+        class="flex min-w-10 items-center justify-center rounded-full bg-violet-600 px-3 py-1 text-sm text-white"></span>
+    </h2>
+  </header>
+  <div id="bday-container" class="mx-auto flex min-h-screen max-w-xl flex-col gap-4 bg-gray-50 p-4">
+  </div>
+  <button id="clr-btn"
+    class="mx-auto mb-6 block rounded-xl border border-violet-200 bg-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md transition duration-200 hover:bg-violet-700 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-violet-200 active:scale-95">
+    Clear birthdays
+  </button>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
